@@ -174,11 +174,15 @@ b{font-weight:600}
 #rsvp h2 .s{margin:0 0 -.42em 1em;font-size:clamp(50px,13cqw,76px);color:#b58d92;position:relative;z-index:1}
 
 /* mừng cưới */
-.gift{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:38px}
-.qr{width:128px;height:128px;margin:0 auto 14px;border:1px solid var(--nhat);display:grid;place-items:center;font-size:17px}
-.qr img{width:100%;height:100%;object-fit:contain}
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:38px}
+.qr{width:min(100%,150px);aspect-ratio:1;margin:0 auto 6px;background:50%/100% no-repeat;display:grid;place-items:center;font-size:17px}
+.qr img{width:100%;height:100%;opacity:0}   /* mã nhìn thấy là bản tách nền; ảnh có nền nằm trên để khách nhấn giữ và lưu */
 .gift h3{font:500 19px/1.5 var(--chu);letter-spacing:0;text-transform:none}
-.gift .num{font-size:21px;overflow-wrap:anywhere}
+.gift .num{font-size:min(19px,4.6cqw);font-weight:500;white-space:nowrap}
+.gift article{display:flex;flex-direction:column;align-items:center}
+.gift h3{min-height:3em;display:grid;place-items:center}
+.gift .chu{font-size:16px;line-height:1.4;min-height:2.8em}
+.gift a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px;text-decoration-thickness:1px}
 .gift button{min-height:44px;margin-top:10px;padding:6px 16px;background:none;border:1px solid var(--wine);font:400 17px var(--chu);cursor:pointer}
 
 /* kết */
@@ -189,7 +193,6 @@ b{font-weight:600}
 #ket .vong.ra img{clip-path:inset(0)}
 #ket .but{font-size:min(15.5cqw,86px);line-height:1.25}
 #ket .but.va{font-family:var(--va);font-size:min(10cqw,54px);color:#c9a07a;line-height:1}
-@media(max-width:380px){.qr{width:112px;height:112px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.quay{animation:none}#mo-dau,#mo-dau *,.hh,.k,.la,.vong img{transition:none!important}}
 </style>
 </head>
@@ -294,8 +297,8 @@ const T = {
   hanXacNhan: "",      // "Vui lòng phản hồi trước ngày ..."
   linkLoiChuc: "https://docs.google.com/forms/d/e/1FAIpQLSfgLr1GDymmrYVxhvAO-7GEzfQo_LPVmIQnVqHEPDhpQuk6eQ/viewform",     // link Google Form, Zalo hoặc Messenger
   taiKhoan: [
-    { cua: "Chú rể Ngọc Huy", nganHang: "", so: "", chu: "", qr: "" },
-    { cua: "Cô dâu Thanh Huỳnh", nganHang: "", so: "", chu: "", qr: "" }
+    { cua: "Chú rể Ngọc Huy", nganHang: "Techcombank", so: "1903 4495 6360 14", chu: "PHAM NGOC HUY", qr: "qr-huy.png" },
+    { cua: "Cô dâu Thanh Huỳnh", nganHang: "Techcombank", so: "1903 8705 2870 13", chu: "DUONG NGUYEN THANH HUYNH", qr: "qr-huynh.png" }
   ],
   mauTrangPhuc: [["#b9d4ed", "Xanh nhạt"], ["#f0b2c0", "Hồng"], ["#5e230d", "Nâu"], ["#e7cc9a", "Vàng be"]],
   anh: { savethedate: "anh-save-the-date.webp", chinh: "anh-loi-moi.webp" }   // tên file ảnh, ví dụ "anh1.jpg"
@@ -344,7 +347,7 @@ const nut = (id, url, chu, chua) => $(id).innerHTML = /^https:\/\//.test(url) ?
 nut("b-rsvp", T.linkXacNhan, "Xác nhận tham dự", "Link xác nhận sẽ gắn ở đây");
 nut("b-chuc", T.linkLoiChuc, "Viết lời chúc", "Link gửi lời chúc sẽ gắn ở đây");
 
-$("gift").innerHTML = T.taiKhoan.map((t, i) => `<article class="hh"><div class="qr">${t.qr ? `<img src="${esc(t.qr)}" alt="Mã QR chuyển khoản, ${esc(t.cua)}">` : cho("", "Mã QR")}</div><h3>${esc(t.cua)}</h3><p>${cho(t.nganHang, "Ngân hàng")}</p><p class="num">${cho(t.so, "Số tài khoản")}</p><p>${cho(t.chu, "Tên chủ tài khoản")}</p>${t.so ? `<button id="cp${i}" data-so="${esc(t.so)}">Sao chép số</button>` : ""}</article>`).join("");
+$("gift").innerHTML = T.taiKhoan.map((t, i) => `<article class="hh"><div class="qr"${t.qr ? ` style="background-image:url(${esc(t.qr.replace(".png", "-trong.png"))})"` : ""}>${t.qr ? `<img src="${esc(t.qr)}" alt="Mã QR chuyển khoản, ${esc(t.cua)}">` : cho("", "Mã QR")}</div><h3>${esc(t.cua)}</h3><p>${cho(t.nganHang, "Ngân hàng")}</p><p class="num">${cho(t.so, "Số tài khoản")}</p><p class="chu">${cho(t.chu, "Tên chủ tài khoản")}</p>${t.so ? `<button id="cp${i}" data-so="${esc(t.so.replace(/\s/g, ""))}">Sao chép số</button>` : ""}${t.qr ? `<a href="${esc(t.qr)}" download="${esc(t.qr)}">Lưu mã QR</a>` : ""}</article>`).join("");
 $("gift").addEventListener("click", async e => {
   const b = e.target.closest("button"); if (!b) return;
   try { await navigator.clipboard.writeText(b.dataset.so); b.textContent = "Đã sao chép"; }
