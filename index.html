@@ -406,6 +406,7 @@ $("han").textContent = T.hanXacNhan;
 $("b-rsvp").innerHTML = `<a class="pb hh" href="${esc(T.linkXacNhan)}" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><div class="lung"></div><img class="than" src="kem-than.webp" alt=""><div class="nap"><div class="t"><img src="kem-nap.webp" alt=""><img class="dau" src="sap.webp" alt=""></div><img class="m" src="do-nap-mo.webp" alt=""></div><svg class="ngoc" viewBox="0 0 400 120" aria-hidden="true">${[["#cdbfae", 8.6, 0], ["#f3eadd", 7, 0], ["#fff", 3, -1.6]].map(([c, w, l]) => `<path d="M6 8C30 70 110 104 190 92S330 20 372 44S352 110 300 104" stroke="${c}" stroke-width="${w}" stroke-dasharray="0 9.300" transform="translate(${l} ${l})"/>`).join("")}</svg></a><a class="btn sang hh" href="${esc(T.linkXacNhan)}" target="_blank" rel="noopener">${icon("i-nhan")}Xác nhận tham dự</a>`;
 $("b-chuc").innerHTML = `<a class="btn sang" href="${esc(T.linkLoiChuc)}" target="_blank" rel="noopener">${icon("i-but")}Viết lời chúc</a>`;
 $("moqua").innerHTML = icon("i-qua") + "Mở quà mừng";
+for (const t of T.taiKhoan) new Image().src = t.qr.replace(".png", "-trong.png");   // tải sẵn, để đổi thẻ là thấy mã ngay
 $("moqua").addEventListener("click", () => {
   const mo2 = $("qua").classList.toggle("ra2"); $("moqua").setAttribute("aria-expanded", mo2);
   $("moqua").innerHTML = icon("i-qua") + (mo2 ? "Đóng lại" : "Mở quà mừng");
