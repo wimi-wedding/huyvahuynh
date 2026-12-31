@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Thiệp cưới Huy và Huỳnh</title>
+<meta name="claude:search" content="Thiệp cưới online của Huy và Huỳnh, tông đỏ burgundy, tối giản. Mở đầu là chiếc thiệp giữa hoa giấy và đĩa than. Khách xem lời mời, thời gian địa điểm, dress code, mở link xác nhận tham dự, gửi lời chúc và sao chép số tài khoản mừng cưới. Chạm để mở thiệp, có nhạc piano nền và nút tắt nhạc. Online wedding invitation, save the date, RSVP.">
+<meta property="og:title" content="Thiệp cưới Huy và Huỳnh">
+<meta property="og:description" content="Trân trọng kính mời bạn đến chung vui cùng chúng mình.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wimi-wedding.github.io/huyvahuynh/">
+<meta property="og:image" content="https://wimi-wedding.github.io/huyvahuynh/xem-truoc.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Noto+Serif+Display:ital,wght@0,300;0,400;1,300&display=swap">
+<style>
+:root{--wine:#5b0e1e;--deep:#480915;--rose:#f1e2e1;--blush:#e3bfbd;--ink:#35121a;--serif:"Noto Serif Display","Playfair Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:300 17px/1.7 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+section{padding:clamp(72px,11vw,150px) max(6vw,22px)}
+.in{max-width:1120px;margin:auto}
+h1,h2,h3,p,ol,dl,dd,figure{margin:0;padding:0}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.15}
+h2{font-size:clamp(38px,6.4vw,68px);text-wrap:balance}
+h3{font-size:27px}
+a,button{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.wine{background:var(--wine);color:#fbeeed}
+.rose{background:var(--rose)}
+.c{text-align:center}
+.lead{max-width:34em;margin-top:22px}
+.c .lead{margin-inline:auto}
+.todo{font-style:italic;opacity:.72}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 34px;margin-top:36px;border:1px solid var(--wine);background:var(--wine);color:#fff;font:400 16px/1.4 inherit;font-family:inherit;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--wine)}
+.btn.off{background:transparent;color:var(--wine);border-style:dashed;cursor:default}
+.xi{fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:square}
+
+/* màn mở đầu */
+#mo-dau{position:fixed;inset:0;z-index:8;overflow:hidden;background:#ecd3cf;display:grid;place-items:center;transition:opacity 1s 1.25s,visibility 0s 2.3s}
+.canh{--w:min(66vw,43svh,430px);position:relative;width:var(--w);aspect-ratio:5/7;transition:transform 1.5s .9s cubic-bezier(.5,0,.3,1);perspective:calc(var(--w)*4)}
+.canh>*{position:absolute}
+.dia{display:block;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle closest-side,#ecd3cf 0 3%,var(--wine) 3.6% 33%,#a94a59 33.6% 34.6%,transparent 35.2%),conic-gradient(from 20deg,#0000 0 8%,#fff3 13%,#0000 19% 57%,#ffffff2b 63%,#0000 70%),repeating-radial-gradient(circle,#1c1617 0 1.1%,#282122 1.6% 2.2%)}
+.canh .dia{width:104%;left:27%;top:-23%;box-shadow:0 .8em 2em #5b0e1e55}
+.canh .dia::after{content:"Huy  Huỳnh";white-space:pre;position:absolute;inset:0;display:grid;place-items:center;padding-bottom:18%;font:italic 300 calc(var(--w)*.036)/1 var(--serif);color:#fbeeed}
+.quay{animation:quay 7s linear infinite}
+@keyframes quay{to{transform:rotate(1turn)}}
+.ruot,.bia{inset:0;box-shadow:0 1.2em 2.6em #3a081455}
+.ruot{background:#fffaf8;color:var(--wine);display:grid;place-items:center;font:italic 300 calc(var(--w)*.12)/1.2 var(--serif)}
+.bia{background:linear-gradient(115deg,#6b1326,var(--wine) 45%,#4d0a18);color:#fbeeed;transform-origin:left;transition:transform 1.5s cubic-bezier(.45,.05,.25,1);display:grid;justify-items:center;align-content:center;gap:calc(var(--w)*.05);text-align:center;cursor:pointer;padding-bottom:15%;transform-style:preserve-3d}
+.bia::before{content:"";position:absolute;inset:4%;border:1px solid #d9a5a4;pointer-events:none;backface-visibility:hidden}
+.bia>*{backface-visibility:hidden}
+.bia .xi{width:23%;color:var(--blush);stroke-width:5}
+.bia h1{font-size:calc(var(--w)*.19);line-height:1.12;text-align:left;letter-spacing:-.02em}
+.bia h1 span{display:block}
+.bia h1 i{display:block;font-size:.42em;line-height:1;color:var(--blush);margin:.1em 0 -.05em .1em}
+#mo{min-height:46px;padding:6px 26px;background:#fbeeed;color:var(--wine);border:1px solid #fbeeed;font:400 16px/1.3 "Be Vietnam Pro",sans-serif;cursor:pointer}
+#mo:hover{background:transparent;color:#fbeeed}
+.h1,.h2{pointer-events:none;transition:transform 1.8s .5s ease-in}
+.h1{width:98%;left:-41%;top:-27%;transform:scaleX(-1)}
+.h2{width:122%;right:-41%;bottom:-35%;transform:scaleX(-1)}
+.mo .bia{transform:rotateY(-168deg)}
+.mo .canh{transform:scale(1.5)}
+.mo .h1{transform:translate(-60%,-40%) scaleX(-1)}
+.mo .h2{transform:translate(60%,50%) scaleX(-1)}
+.mo#mo-dau{opacity:0;visibility:hidden}
+
+/* save the date + ảnh */
+#std{min-height:100svh;display:grid;align-items:center}
+.std{width:100%;display:grid;grid-template-columns:6fr 5fr;gap:clamp(36px,6vw,90px);align-items:center}
+.std h2{font-size:clamp(68px,12.5vw,168px);line-height:1;letter-spacing:-.02em;margin-bottom:.4em}
+.std h2 span{display:block}
+.std .ph{background:#7a2233;color:var(--blush)}
+
+/* hiện nhẹ nhàng khi lướt tới */
+.hh{opacity:0;transform:translateY(26px);transition:opacity 1.3s ease-out,transform 1.3s ease-out}
+.ph.hh{transform:scale(.965)}
+.hh.ra{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.quay{animation:none}#mo-dau,#mo-dau *{transition:none!important}.hh{transition:none}}
+.date{display:flex;gap:clamp(18px,4vw,44px);font-family:var(--serif)}
+.date div+div{border-left:1px solid #a4606b;padding-left:clamp(18px,4vw,44px)}
+.date b{display:block;font-weight:300;font-size:clamp(34px,6vw,60px);line-height:1.15;min-width:1.1em;font-variant-numeric:lining-nums}
+.date span{font:300 15px/1.4 "Be Vietnam Pro",sans-serif}
+
+.khoa,.khoa body{overflow:hidden;height:100%}
+#nhac{position:fixed;z-index:7;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:52px;height:52px;padding:2px;border:0;border-radius:50%;background:#fff;box-shadow:0 2px 12px #3a081455;cursor:pointer}
+#nhac .dia{animation:quay 4s linear infinite paused}
+#nhac[aria-pressed=true] .dia{animation-play-state:running}
+#nhac::after{content:"";position:absolute;left:4px;right:4px;top:24px;height:4px;background:#fff;outline:1px solid var(--wine);transform:rotate(-45deg)}
+#nhac[aria-pressed=true]::after{display:none}
+#nhac[hidden]{display:none}
+
+/* lời mời */
+.fam{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:760px;margin:0 auto clamp(48px,7vw,84px)}
+.fam h3{color:var(--wine);margin-bottom:10px}
+.names{color:var(--wine);margin:clamp(36px,6vw,64px) 0 clamp(48px,7vw,88px);font-size:clamp(42px,9.4vw,112px);line-height:1.2}
+.names small{display:block;font:300 16px/1.6 "Be Vietnam Pro",sans-serif;color:var(--ink);margin-top:14px}
+.names i{display:block;font-size:.55em;margin:.15em 0}
+.names span{display:inline-block}
+
+/* ảnh */
+.ph{position:relative;overflow:hidden;background:var(--blush);color:var(--wine);display:grid;place-items:center;align-content:center;gap:16px;aspect-ratio:3/4}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph .xi{width:min(38%,150px);opacity:.55}
+.ph figcaption{font-size:15px;font-weight:400}
+.ph.wide{aspect-ratio:16/10}
+@media(max-width:600px){.ph.wide{aspect-ratio:4/5;margin-inline:calc(-1*max(6vw,22px))}}
+
+/* save the date */
+.when{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,100px);margin-top:clamp(40px,6vw,72px)}
+#ngay .date b{font-size:clamp(56px,10vw,112px);line-height:1.1}
+#ngay .date{margin-top:20px}
+.lunar{margin-top:18px}
+.cal{margin-top:36px;display:grid;grid-template-columns:repeat(7,1fr);max-width:380px;text-align:center;font-size:15px}
+.cal span{aspect-ratio:1;display:grid;place-items:center}
+.cal .h{color:#8a4a55}
+.cal .d{background:var(--wine);color:#fff;border-radius:50%;font-weight:500}
+.ev{padding:26px 0;border-top:1px solid #cfa3a4}
+.ev:last-child{border-bottom:1px solid #cfa3a4}
+.ev h3{font-size:32px}
+.ev dl{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;margin-top:12px}
+.ev dt{color:#8a4a55}
+.ev a{display:inline-flex;min-height:44px;align-items:center;margin:8px 22px 0 0;text-underline-offset:5px;text-decoration-thickness:1px}
+
+/* dress code */
+.tone{display:grid;grid-template-columns:repeat(5,1fr);height:clamp(260px,38vw,440px);margin-top:clamp(40px,6vw,64px)}
+.tone div{display:flex;align-items:flex-end;padding:16px;font-weight:400;font-size:15px;line-height:1.35}
+@media(max-width:600px){.tone{grid-template-columns:1fr;height:auto}.tone div{height:78px;align-items:center;padding-inline:22px;font-size:16px}}
+
+/* mừng cưới */
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px);margin-top:clamp(56px,8vw,88px);text-align:left}
+.gift article{border:1px solid var(--blush);padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:20px;align-items:start}
+.gift h3{color:var(--wine);margin-bottom:10px}
+.gift .num{font-size:21px;font-weight:400;overflow-wrap:anywhere}
+.qr{width:128px;height:128px;background:#fff;display:grid;place-items:center;font-size:14px;color:var(--wine)}
+.qr img{width:100%;height:100%;object-fit:contain}
+.gift button{min-height:44px;margin-top:12px;padding:6px 18px;background:none;border:1px solid var(--wine);color:var(--wine);font:400 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+#ket .ph{max-width:460px;margin:0 auto 56px;aspect-ratio:4/5;background:#7a2233;color:var(--blush)}
+#ket .sign{font:italic 300 clamp(38px,7vw,64px)/1.3 var(--serif);margin-top:36px}
+@media(max-width:820px){.std,.when,.gift{grid-template-columns:1fr}}
+@media(max-width:400px){.fam{gap:12px}.gift article{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="xi" viewBox="-4 -4 208 134"><path d="M8 10H92M50 0V28M20 28H80M24 42H76V62H24ZM36 62V80M64 62V80M108 10H192M150 0V28M120 28H180M124 42H176V62H124ZM136 62V80M164 62V80M0 80H200M20 94H80V124H20ZM120 94H180V124H120Z"/></symbol></svg>
+
+<div id="mo-dau">
+  <div class="canh">
+    <span class="dia quay"></span>
+    <div class="ruot">Save the date</div>
+    <div class="bia">
+      <svg class="xi" viewBox="-4 -4 208 134" aria-hidden="true"><use href="#xi"/></svg>
+      <h1><span>Huy</span><i>và</i><span>Huỳnh</span></h1>
+      <button id="mo" type="button">Mở thiệp</button>
+    </div>
+    <img class="h1" src="hoa-tren.webp" alt=""><img class="h2" src="hoa-duoi.webp" alt="">
+  </div>
+</div>
+
+<section id="std" class="wine"><div class="in std">
+  <div><h2><span>Save</span><span>the date</span></h2><div class="date" data-date></div></div>
+  <figure class="ph" data-photo="savethedate"></figure>
+</div></section>
+
+<section id="moi" class="c"><div class="in">
+  <div class="fam" id="fam"></div>
+  <p class="lead">Trân trọng kính mời quý khách đến dự buổi tiệc chung vui cùng gia đình chúng tôi, mừng lễ thành hôn của hai con</p>
+  <h2 class="names"><span>Phạm Ngọc</span> <span>Huy</span><small>Chú rể</small><i>&amp;</i><span>Dương Nguyễn</span> <span>Thanh Huỳnh</span><small>Cô dâu</small></h2>
+  <figure class="ph wide" data-photo="chinh"></figure>
+</div></section>
+
+<section id="ngay" class="rose"><div class="in">
+  <h2>Thời gian và địa điểm</h2>
+  <div class="when">
+    <div><p id="thu"></p><div class="date" data-date></div><p class="lunar" id="lunar"></p><div class="cal" id="cal"></div></div>
+    <div id="events"></div>
+  </div>
+</div></section>
+
+<section id="dress" class="c" style="padding-inline:0;padding-bottom:0">
+  <div style="padding-inline:22px"><h2>Dress code</h2>
+  <p class="lead">Sẽ thật đẹp nếu bạn chọn trang phục lịch sự theo những gam màu này. Riêng màu trắng, xin dành cho cô dâu.</p></div>
+  <div class="tone">
+    <div style="background:#5b0e1e;color:#fff">Đỏ burgundy</div>
+    <div style="background:#d9a5a4">Hồng khói</div>
+    <div style="background:#e6d8c8">Be</div>
+    <div style="background:#6d4a3f;color:#fff">Nâu</div>
+    <div style="background:#1d1718;color:#fff">Đen</div>
+  </div>
+</section>
+
+<section id="rsvp" class="c"><div class="in">
+  <h2>Bạn sẽ đến chứ?</h2>
+  <p class="lead">Sự có mặt của bạn là niềm vui của chúng mình. Cho chúng mình biết bạn có tham dự được không, để đón tiếp bạn chu đáo nhất nhé.</p>
+  <p id="han"></p>
+  <span id="b-rsvp"></span>
+</div></section>
+
+<section id="mung" class="rose c"><div class="in">
+  <h2>Gửi lời chúc</h2>
+  <p class="lead">Một lời chúc nhỏ cũng là món quà chúng mình sẽ giữ mãi.</p>
+  <span id="b-chuc"></span>
+  <h2 style="margin-top:clamp(72px,10vw,120px)">Mừng cưới online</h2>
+  <p class="lead">Nếu không thể đến chung vui, bạn có thể gửi quà mừng qua tài khoản dưới đây.</p>
+  <div class="gift" id="gift"></div>
+</div></section>
+
+<section id="ket" class="wine c"><div class="in">
+  <figure class="ph" data-photo="ket"></figure>
+  <h2>Cảm ơn bạn</h2>
+  <p class="lead">Cảm ơn bạn đã luôn yêu thương và đồng hành cùng chúng mình. Được gặp bạn trong ngày vui này là điều chúng mình mong chờ nhất.</p>
+  <p class="sign">Huy và Huỳnh</p>
+</div></section>
+
+<audio id="am" src="nhac.mp3" loop preload="auto"></audio>
+<button id="nhac" type="button" aria-label="Nhạc nền" aria-pressed="false" hidden><span class="dia"></span></button>
+
+<script>
+/* ===== THÔNG TIN THIỆP: chỉ cần sửa phần này. Để "" nếu chưa có. ===== */
+const T = {
+  ngay: "",            // "2027-05-16" (năm-tháng-ngày)
+  amLich: "",          // "Nhằm ngày 11 tháng 4 năm Đinh Mùi"
+  nhaTrai: { ong: "", ba: "" },
+  nhaGai:  { ong: "", ba: "" },
+  suKien: [            // gio: "18:00"
+    { ten: "Lễ cưới", gio: "", noi: "", diaChi: "" },
+    { ten: "Tiệc cưới", gio: "", noi: "", diaChi: "" }
+  ],
+  linkXacNhan: "",     // link Google Form
+  hanXacNhan: "",      // "Vui lòng phản hồi trước ngày ..."
+  linkLoiChuc: "",     // link Google Form, Zalo hoặc Messenger
+  taiKhoan: [
+    { cua: "Chú rể Ngọc Huy", nganHang: "", so: "", chu: "", qr: "" },
+    { cua: "Cô dâu Thanh Huỳnh", nganHang: "", so: "", chu: "", qr: "" }
+  ],
+  anh: { savethedate: "", chinh: "", ket: "" }   // tên file ảnh, ví dụ "anh1.jpg"
+};
+{
+const $ = i => document.getElementById(i);
+const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const cho = (v, nhan) => v ? esc(v) : `<span class="todo">${nhan}</span>`;
+const [y, m, d] = T.ngay ? T.ngay.split("-") : [];
+
+for (const e of document.querySelectorAll("[data-date]"))
+  e.innerHTML = [["Ngày", d], ["Tháng", m], ["Năm", y]].map(([l, v]) => `<div><b>${v || "–"}</b><span>${l}</span></div>`).join("");
+
+$("fam").innerHTML = [["Nhà trai", T.nhaTrai], ["Nhà gái", T.nhaGai]].map(([l, p]) =>
+  `<div><h3>${l}</h3><p>Ông ${cho(p.ong, "(họ tên)")}<br>Bà ${cho(p.ba, "(họ tên)")}</p></div>`).join("");
+
+const nhan = { chinh: "Ảnh cưới chính", savethedate: "Ảnh save the date", ket: "Ảnh kết thiệp" };
+for (const f of document.querySelectorAll("[data-photo]")) {
+  const k = f.dataset.photo;
+  f.innerHTML = T.anh[k] ? `<img src="${esc(T.anh[k])}" alt="Ảnh cưới Huy và Huỳnh">` :
+    `<svg class="xi" viewBox="-4 -4 208 134" aria-hidden="true"><use href="#xi"/></svg><figcaption>${nhan[k]}</figcaption>`;
+}
+
+if (y) {
+  const w = new Date(y, m - 1, d).getDay(), first = (new Date(y, m - 1, 1).getDay() + 6) % 7, n = new Date(y, m, 0).getDate();
+  $("thu").textContent = ["Chủ nhật", "Thứ hai", "Thứ ba", "Thứ tư", "Thứ năm", "Thứ sáu", "Thứ bảy"][w];
+  $("cal").innerHTML = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"].map(t => `<span class="h">${t}</span>`).join("") + "<span></span>".repeat(first) +
+    Array.from({ length: n }, (_, i) => `<span${i + 1 == d ? ' class="d"' : ""}>${i + 1}</span>`).join("");
+}
+$("lunar").textContent = T.amLich;
+
+$("events").innerHTML = T.suKien.map(e => {
+  const q = encodeURIComponent([e.noi, e.diaChi].filter(Boolean).join(", "));
+  let a = q ? `<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Xem bản đồ</a>` : "";
+  if (y && e.gio) {
+    const [h, p] = e.gio.split(":"), g = y + m + d + "T", z = Math.min(+h + 2, 23);
+    a += `<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.ten + " Huy và Huỳnh")}&dates=${g}${h}${p}00/${g}${z}${z == 23 ? "59" : p}00&ctz=Asia/Ho_Chi_Minh&location=${q}" target="_blank" rel="noopener">Thêm vào lịch</a>`;
+  }
+  return `<div class="ev"><h3>${esc(e.ten)}</h3><dl><dt>Thời gian</dt><dd>${cho(e.gio, "Sẽ cập nhật")}</dd><dt>Địa điểm</dt><dd>${cho(e.noi, "Sẽ cập nhật")}</dd><dt>Địa chỉ</dt><dd>${cho(e.diaChi, "Sẽ cập nhật")}</dd></dl>${a}</div>`;
+}).join("");
+
+$("han").textContent = T.hanXacNhan;
+const nut = (id, url, chu, chua) => $(id).innerHTML = /^https:\/\//.test(url) ?
+  `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${chu}</a>` : `<span class="btn off">${chua}</span>`;
+nut("b-rsvp", T.linkXacNhan, "Xác nhận tham dự", "Link xác nhận sẽ gắn ở đây");
+nut("b-chuc", T.linkLoiChuc, "Viết lời chúc", "Link gửi lời chúc sẽ gắn ở đây");
+
+$("gift").innerHTML = T.taiKhoan.map((t, i) => `<article><div><h3>${esc(t.cua)}</h3><p>${cho(t.nganHang, "Ngân hàng")}</p><p class="num">${cho(t.so, "Số tài khoản")}</p><p>${cho(t.chu, "Tên chủ tài khoản")}</p>${t.so ? `<button id="cp${i}" data-so="${esc(t.so)}">Sao chép số</button>` : ""}</div><div class="qr">${t.qr ? `<img src="${esc(t.qr)}" alt="Mã QR chuyển khoản, ${esc(t.cua)}">` : "Mã QR"}</div></article>`).join("");
+$("gift").addEventListener("click", async e => {
+  const b = e.target.closest("button"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.so); b.textContent = "Đã sao chép"; }
+  catch { b.textContent = "Hãy giữ vào số để chép"; }
+  setTimeout(() => b.textContent = "Sao chép số", 2000);
+});
+
+/* Trình duyệt chỉ cho phát nhạc sau khi khách chạm, nên nhạc bắt đầu lúc mở thiệp. */
+const am = $("am"), nn = $("nhac"), goc = document.documentElement;
+let muon = false;
+am.volume = .7;
+const phat = () => { muon = true; am.play().catch(() => { muon = false; }); };
+for (const ev of ["play", "pause"]) am.addEventListener(ev, () => nn.setAttribute("aria-pressed", !am.paused));
+nn.addEventListener("click", () => { if (am.paused) phat(); else { muon = false; am.pause(); } });
+document.addEventListener("visibilitychange", () => { if (document.hidden) am.pause(); else if (muon) phat(); });
+
+/* Chữ và ảnh hiện nhẹ nhàng khi lướt tới */
+const ds = document.querySelectorAll("section h2, section .date, section .ph, section .lead, .fam, .ev, .cal, .tone, .gift article");
+const xem = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add("ra"); xem.unobserve(e.target); } }, { threshold: .12 });
+goc.classList.add("khoa");
+for (const e of ds) e.classList.add("hh");
+const mo = $("mo-dau");
+mo.querySelector(".bia").addEventListener("click", () => {
+  if (mo.classList.contains("mo")) return;
+  mo.classList.add("mo"); phat(); scrollTo(0, 0);
+  setTimeout(() => { goc.classList.remove("khoa"); nn.hidden = false; for (const e of ds) xem.observe(e); }, 1300);
+  setTimeout(() => { mo.hidden = true; mo.style.display = "none"; }, 2500);
+});
+}
+</script>
+</body>
+</html>
